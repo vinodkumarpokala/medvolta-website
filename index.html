@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section id="home" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h1>Medvolta Pvt Ltd</h1>
+      <p>Pioneering Health. Powering Progress.</p>
+      <a class="btn" href="#contact">Get in Touch</a>
+    </div>
+    <div class="hero-image">
+      <img src="/static/assets/hero.jpg" alt="manufacturing">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>Medvolta Pvt Ltd is a pharmaceutical manufacturing company focused on high-quality formulations, regulatory compliance, and timely supply chain solutions.</p>
+    <ul>
+      <li>GMP certified production</li>
+      <li>Analytical and QC labs</li>
+      <li>Contract manufacturing</li>
+    </ul>
+  </div>
+</section>
+
+<section id="products" class="section">
+  <div class="container">
+    <h2>Products</h2>
+    <div class="product-grid">
+      <article class="product-card">
+        <h3>Product A</h3>
+        <p>Short description or dosage form.</p>
+      </article>
+      <article class="product-card">
+        <h3>Product B</h3>
+        <p>Short description or dosage form.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <form id="contactForm" action="/" method="post" onsubmit="handleContact(event);">
+      <label>Name</label>
+      <input name="name" required>
+      <label>Email</label>
+      <input name="email" type="email" required>
+      <label>Message</label>
+      <textarea name="message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </div>
+</section>
+{% endblock %}

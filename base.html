@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medvolta Pvt Ltd — Pharmaceutical Manufacturing</title>
+  <meta name="description" content="Medvolta Pvt Ltd - Pharmaceutical manufacturing, formulation, and supply.">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo"><img src="/static/assets/logo.svg" alt="Medvolta logo"></a>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; {{ current_year if current_year else '2025' }} Medvolta Pvt Ltd. All rights reserved.</p>
+      <p>Registered Address · Phone: +91-XXXXXXXXXX · Email: contact@medvoltapvtltd.com</p>
+    </div>
+  </footer>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
